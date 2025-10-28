@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#FFF6F8FA"
+    android:backgroundTint="@null"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data Kewarganegaraan Indonesia:"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Input Nama -->
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Lengkap"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input NIK -->
+        <EditText
+            android:id="@+id/etNik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="NIK"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:maxLength="16"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input Kabupaten -->
+        <EditText
+            android:id="@+id/etKabupaten"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kabupaten"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input Kecamatan -->
+        <EditText
+            android:id="@+id/etKecamatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kecamatan"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input Desa -->
+        <EditText
+            android:id="@+id/etDesa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Desa"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input RT -->
+        <EditText
+            android:id="@+id/etRt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="RT"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Input RW -->
+        <EditText
+            android:id="@+id/etRw"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="RW"
+            android:textColor="#000000"
+            android:textColorHint="#888888"
+            android:backgroundTint="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Jenis Kelamin -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jenis Kelamin:"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbLaki"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Laki-Laki"
+                android:textColor="#000000"/>
+
+            <RadioButton
+                android:id="@+id/rbPerempuan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Perempuan"
+                android:textColor="#000000"
+                android:layout_marginStart="16dp"/>
+        </RadioGroup>
+
+        <!-- Status Perkawinan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status Pernikahan :"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <Spinner
+            android:id="@+id/spStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Tombol Simpan -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            app:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF" />
+
+
+
+
+        <!-- Tombol Reset -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            app:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF" />
+
+
+
+        <!-- Daftar Warga -->
+        <TextView
+            android:id="@+id/tvDaftarWarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daftar Warga Negara:\nBelum ada data warga yang tersimpan."
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>
